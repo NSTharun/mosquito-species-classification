@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+librosa
+soundfile
+tensorflow
+scikit-learn
+tqdm
+jupyter
